@@ -1,0 +1,12 @@
+RAG stands for Retrieval-Augmented Generation.
+RAG combines information retrieval with text generation.
+It allows a language model to use external knowledge.
+
+Documents are divided into smaller chunks.
+Each chunk can be converted into an embedding.
+The embeddings are stored in a vector database.
+
+When the user asks a question, the question is also converted into an embedding.
+The system searches for the most similar chunks.
+Finally, the retrieved chunks are provided to the language model.
+The language model uses the retrieved context to generate an answer.
